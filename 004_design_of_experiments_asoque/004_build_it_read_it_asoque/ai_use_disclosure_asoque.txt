@@ -1,0 +1,72 @@
+AI AND SOFTWARE USE DISCLOSURE
+================================================================================
+Student Name:   Efren John N. Asoque
+Program/Block:  BSChE-2B
+Department:     Department of Chemical Engineering, College of Engineering
+Institution:    Bicol University
+Course:         CHEM 13 - Organic Chemistry (Lecture), 1st Semester, AY 2026-2027
+Activity:       Asynchronous Activity No. 4: Build It, Read It
+                (2^k Full Factorial Analysis of Organic Reactions with DOE Workbench)
+Date:           December 14, 2026
+================================================================================
+
+1. REQUIRED COURSE SOFTWARE
+--------------------------------------------------------------------------------
+Tool: DOE Workbench (Version 1.1)
+Purpose & Use:
+- Used as the primary analysis software required for the activity to construct all
+  four 2^k full factorial designs (set to random seed 1), enter and verify the
+  standard-order response data, evaluate factor effects and ANOVA tables, inspect
+  residual diagnostics and Box-Cox plots, generate model graphs (exported as
+  300-dpi PNG figures), and export project files (.doe.json) and PDF reports.
+
+Software Citation:
+Barajas, J. R. B. (2026). DOE Workbench (Version 1.1) [Offline HTML application].
+Course software for CHEM 13 — Organic Chemistry (Lecture), Bicol University.
+
+
+2. ARTIFICIAL INTELLIGENCE TOOLS USED (PERMITTED LEARNING SUPPORT)
+--------------------------------------------------------------------------------
+Consistent with Section 09 (Use of Artificial Intelligence and Software Tools) of
+the activity guidelines, the following AI tools were used strictly as learning
+and presentation aids:
+
+A. Google Gemini
+   Purpose & Use:
+   - Assisted with visual design, layout structuring, and formatting suggestions
+     for the four two-page case sheets (e.g., consistent panel placement,
+     typography, spacing, and visual hierarchy across the portfolio).
+   - Provided minor wording and phrasing suggestions to improve readability.
+
+B. Anthropic Claude
+   Purpose & Use:
+   - Assisted with conceptual explanations of statistical and Design of
+     Experiments (DOE) principles (such as pure error vs. Lenth's margin of error,
+     model hierarchy, R^2 / adjusted R^2 / predicted R^2, adequate precision,
+     curvature testing using center points, residual diagnostics, and Box-Cox
+     transformations).
+   - Assisted with refining grammar, clarity, and sentence structure of my own
+     drafted text for the case sheets.
+
+
+3. OTHER PERMITTED SUPPORT TOOLS
+--------------------------------------------------------------------------------
+- Calculator / Spreadsheet: Used solely to double-check my manual arithmetic for
+  cell means, main effects, interaction effects, coded coefficients, and equation
+  spot checks prior to comparing them with DOE Workbench outputs.
+
+
+4. ACADEMIC INTEGRITY AND COMPLIANCE DECLARATION
+--------------------------------------------------------------------------------
+- No AI tool was used to process or analyze the case datasets, select model
+  terms, diagnose data errors/transformations, or generate conclusions and
+  organic chemistry explanations in place of my own work.
+- No external DOE software (e.g., Design-Expert, Minitab, JMP, R) was used in
+  place of DOE Workbench for any submitted analysis.
+- All predictions, hand calculations, model decisions, chemical reasoning, and
+  final conclusions were independently completed and written in my own words. I
+  take full academic responsibility for the correctness of every number, model,
+  and explanation in this portfolio.
+- In compliance with the DOE Workbench Terms of Use, neither DOE_Workbench.html
+  nor my signed Terms of Use and Acknowledgment form is uploaded to the public
+  GitHub repository.
